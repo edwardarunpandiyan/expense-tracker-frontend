@@ -102,7 +102,7 @@ const styles = {
   list: { listStyle: 'none', padding: 0 },
   listItem: {
     padding: 10,
-    background: '#444444',
+    background: '#646464',
     marginBottom: 10,
     display: 'flex',
     justifyContent: 'space-between',
